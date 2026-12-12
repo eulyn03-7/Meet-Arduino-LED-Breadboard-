@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "author": "Eulyn Dela Cruz",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -208.8,
+      "left": 145.8,
+      "attrs": { "volume": "0.1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -80.2,
+      "left": 249.6,
+      "attrs": { "color": "green", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "bz1:1", "uno:8", "green", [ "v0" ] ],
+    [ "bz1:2", "uno:GND.3", "green", [ "v0" ] ],
+    [ "btn1:1.l", "uno:GND.1", "green", [ "h0" ] ],
+    [ "btn1:2.r", "uno:2", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
